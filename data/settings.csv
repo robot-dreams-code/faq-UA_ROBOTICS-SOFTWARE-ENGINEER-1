@@ -1,12 +1,12 @@
-key,value
-course_name,Product Manager PRO
-course_subtitle,"Відповіді на часті запитання про навчання, оплату, сертифікат і доступ до матеріалів курсу."
-subbrand,faq
-tags,"онлайн-курс, 4 місяці, junior-middle"
-accent,#4BD86A
-site_url,https://robotdreams.cc
-site_label,robotdreams.cc
-contact_title,Не знайшли відповідь?
-contact_text,"Напишіть у підтримку — відповімо в робочий час."
-contact_label,Написати в підтримку
-contact_url,https://robotdreams.cc
+"key","value"
+"course_name","ROS2: автономна навігація для indoor-роботів"
+"course_subtitle","Відповіді на часті запитання про навчання на курсі"
+"subbrand","faq"
+"tags","онлайн-курс, 16 занять, middle"
+"accent","#4BD86A"
+"site_url","https://robotdreams.cc/uk/course/ros2-avtonomna-navigaciya-dlya-indoor-robotiv"
+"site_label","Лектор Руслан Бредун — Team Lead, MilTech"
+"contact_title","Не знайшли відповідь?"
+"contact_text","Напишіть у Slack-канал потоку, і команда курсу відповість."
+"contact_label","Написати в Slack"
+"contact_url","https://robotdreamscc.slack.com/archives/C0CKZRC37GV"
